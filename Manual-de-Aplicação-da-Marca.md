@@ -12,6 +12,9 @@ Observe que o seu corpo utiliza-se de módulos encaixados, num formato de rede.
 A marca busca refletir o pensamento humano como ideia central e objeto da educação, formação e capacitação.
 ## Construção
 Para construção do símbolo, o círculo deve ter a dimensão 10% maior que x, o espaço entre os módulos x, é 20% de x, e o raio de arredondamento do módulo é de 10% de x.
+
+![](https://photos.app.goo.gl/jeFfy8jLGK4HyT626)
+
 Para o posicionamento correto da marca, de forma a preservar a proporção e os espaços, foi desenvolvida uma grade, cuja base é formada pelo módulo x.
 Para construção da versão vertical, também deve-se considerar a grade.
 A marca possui estrutura para que sejam criadas outras assinaturas, apenas com a substituição dos campos “Definição da estrutura” e “Nome da estrutura”.
