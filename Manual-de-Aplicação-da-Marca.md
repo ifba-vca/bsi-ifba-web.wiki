@@ -1,4 +1,5 @@
 > Edição 2015 - Instituto Federal
+Arquivo em [PDF](https://github.com/flaviofilipe/bsi-ifba-web/files/6069555/manual_marca_ifba_2015.pdf).
 
 ## Apresentação
 Em 2014, a Secretaria de Educação Profissional e Tecnológica do Ministério da Educação convidou uma equipe de programadores visuais da Rede Federal de Educação Profissional, Científica e Tecnológica para desenvolverem um plano de trabalho com um objetivo: desenvolver o projeto de Readequação da Marca Instituto Federal (IF).
