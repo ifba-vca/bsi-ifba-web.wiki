@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/flaviofilipe/bsi-ifba-web/wiki)
 * Configuração
 * Componentes
   * Átomos
